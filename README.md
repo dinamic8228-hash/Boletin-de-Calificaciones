@@ -10,3 +10,4 @@ Cuando ya se registraron todas las asignaturas, el botón de mostrar resumen ens
 
 Todo el código está en el archivo Form1.cs y no se usa base de datos ni nada externo, solo los controles básicos de Windows Forms.
 # imagen
+![image alt](https://github.com/dinamic8228-hash/Boletin-de-Calificaciones/blob/5cc67348d75340b2f743d243884ddc1cebd38fcc/imagen_2026-11-27_004815067.png)
